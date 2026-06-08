@@ -1,0 +1,6 @@
+{
+  "name": "ESP32 Multi-Broker MQTT Controller",
+  "description": "Smart web interface for ESP32 with TLS Multi-Broker MQTT switching, DHT11 sensor readings, 4-Relay controllers with dynamic variations, voice commands, and comprehensive live connection & action logs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
